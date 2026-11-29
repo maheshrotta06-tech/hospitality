@@ -80,3 +80,4 @@ Then open `http://localhost:8080`.
 - H2 is used to keep the project easy to run in STS. Each service has its own database file under `./data` when run locally.
 - The frontend is packaged inside the API Gateway, so the entire demo is available from one URL.
 "# hospitality" 
+"# hospitality" 
